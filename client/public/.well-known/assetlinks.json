@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "id.kultus.app",
+        "sha256_cert_fingerprints": ["85:26:FC:84:D9:88:38:16:A9:E4:72:E3:DF:B1:38:3A:EF:1C:FA:4E:13:C2:E3:B2:F4:45:A5:3B:63:2B:B1:2F"]
+      }
+    }]
